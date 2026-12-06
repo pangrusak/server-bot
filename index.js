@@ -55,7 +55,7 @@ client.on(Events.MessageCreate, async (msg) => {
 
     try {
         const res = await ai.chat.completions.create({
-            model: 'gemini-3.1-flash-lite',
+            model: 'gemini-3.5-flash-lite',
             messages: history,
             tools,
         });
